@@ -1,0 +1,11 @@
+Candidate: Dhana Sekhar
+Assignment: Trader Behavior vs Fear/Greed
+
+Key steps performed:
+- Loaded and robustly parsed historical trades and fear/greed index.
+- Normalized timestamps (handles human strings and epoch in ms/s).
+- Created per-trade and per-day aggregated metrics (PnL, win-rate, leverage, volume).
+- Merged daily trading metrics with Fear/Greed classification.
+- Performed visual EDA and basic statistical tests.
+
+Files generated (csv_files/ and outputs/). See charts and CSVs for detailed numbers.
